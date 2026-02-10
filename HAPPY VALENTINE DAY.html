@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HAPPY VALENTINES ❤️</title>
+
+<style>
+body {
+    background: linear-gradient(pink, #ffb6c1);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 40px;
+    overflow: hidden;
+    position: relative;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 1;
+}
+
+h1 {
+    color: red;
+}
+
+.heart {
+    font-size: 60px;
+}
+
+p {
+    font-size: 18px;
+}
+
+#valentineBtn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+#valentineBtn:hover {
+    background: darkred;
+}
+
+/* Floating hearts */
+.heart-float {
+    position: absolute;
+    font-size: 24px;
+    animation: float 6s linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh) translateX(0); }
+    100% { transform: translateY(-10vh) translateX(50px); }
+}
+
+/* Photo styling */
+#photo {
+    border-radius: 10px;
+    width: 100%;
+    max-width: 100px;
+    margin-top: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Music -->
+<audio autoplay loop>
+  <source src="c:\Users\NELLY\Downloads\MARIOO_files" type="audio/mpeg">
+</audio>
+
+<!-- Floating hearts -->
+<div class="heart-float" style="left: 10%;">❤️</div>
+<div class="heart-float" style="left: 30%;">💘</div>
+<div class="heart-float" style="left: 50%;">💖</div>
+<div class="heart-float" style="left: 70%;">❤️</div>
+<div class="heart-float" style="left: 90%;">💘</div>
+
+<div class="card">
+<h1>Happy Valentine’s Day ❤️</h1>
+
+<div class="heart">💘</div>
+
+<p>My dear MESHACK,</p>
+
+<p>
+Happy Valentine’s Day my love ❤️  
+I just want you to know how grateful I am to have you in my life.  
+You bring so much happiness into my days, and even on hard moments,  
+thinking about you makes everything feel lighter.
+</p>
+
+<p>
+Thank you for loving me, supporting me, and being patient with me.  
+You mean more to me than words can explain.  
+Being with you feels like home.
+</p>
+
+<p>
+I may not have expensive gifts, but I’m giving you something priceless —  
+my heart, my loyalty, and my love.I hope i will get that in return .
+</p>
+
+<img id="photo" src="c:\Users\NELLY\Desktop\MY VALENTINE\WhatsApp Image 2026-02-09 at 10.24.19 PM.jpeg" alt="Us together">
+
+<p>
+Always yours,<br>
+IRENE 💕  
+</p>
+
+<button id="valentineBtn" onclick="alert('Will you be my Valentine? ❤️')">Will you be my Valentine?</button>
+
+</div>
+
+</body>
+</html>
